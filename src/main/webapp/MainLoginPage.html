@@ -1,0 +1,55 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>TSR</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" charset="ISO-8859-1" />
+<link rel="stylesheet" href="MainLoginPage.css" />
+</head>
+
+<body>
+<div id="logo_div">
+<img id="image" src="Picsart_24-10-02_22-19-03-595.png" />
+<div id="logo_text">
+<span style="font-size:2.6vw;">ONGOLE</span>
+<p><span style="font-size:2.5vw; color:dodgerblue;">T</span>REASURE <span style="font-size:2vw;">S</span>AVINGS <span style="font-size:2vw; color:dodgerblue;">R</span>GUKT</p>
+</div>
+</div>
+
+<div id="admin_div">
+<button class="admin_but" onclick="document.location='adminloginpage'">Admin</button><br /><!-- Admin_Login.html -->
+
+<div id="customer_but" onclick="customer_options()">
+<button class="admin_but">Customer</button>
+<div id="customer_opt">
+<a href="customerregisterpage" class="reg_login_but" >Register</a><br /><!-- Registration_form.html -->
+<a href="customerloginpage" class="reg_login_but">Login</a><!-- Customer_Login.html -->
+</div>
+</div>
+
+</div>
+<div id='instructions'>
+<p>
+A small deposit can make big difference in future. So, save money and be safe, open an account in TSRBank instantly.
+We're here to protect your money. TSRBank assures you a wealthy tomorrow. 
+</p>
+
+</div>
+</body>
+
+<script>
+var flag=0;
+function customer_options()
+{
+		if(flag==0)
+		{
+			customer_opt.style.display="block";
+			flag=1;
+		}
+		else
+		{
+			customer_opt.style.display="none";
+			flag=0;
+		}
+}
+</script>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>TSR</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="tsr.css" />
+</head>
+
+<body>
+<div id="logo_div">
+<img id="image" src="Picsart_24-10-02_22-19-03-595.png" />
+<div id="logo_text">
+<span style="font-size:2.6vw;">ONGOLE</span>
+<p><span style="font-size:2.5vw; color:dodgerblue;">T</span>REASURE <span style="font-size:2vw;">S</span>AVINGS <span style="font-size:2vw; color:dodgerblue;">R</span>GUKT</p>
+</div>
+</div>
+
+<div id="admin_div" onclick="admin_next1()">
+<button class="admin_but" onclick="document.location='Admin_Login.html'">Admin</button><br />
+
+<div id="customer_but" onclick="customer_options()">
+<button class="admin_but">Customer</button>
+<div id="customer_opt">
+<a href="Registration_form.html" class="reg_login_but" >Register</a><br />
+<a href="Customer_Login.html" class="reg_login_but">Login</a>
+</div>
+</div>
+
+</div>
+</body>
+
+<script>
+var flag=0;
+function customer_options()
+{
+		if(flag==0)
+		{
+			customer_opt.style.display="block";
+			flag=1;
+		}
+		else
+		{
+			customer_opt.style.display="none";
+			flag=0;
+		}
+}
+</script>
+</html>
+
+<script>
+function mufunc()
+{
+	document.location="Admin_login.html";
+}
+</script>

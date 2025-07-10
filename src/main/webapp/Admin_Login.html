@@ -1,0 +1,48 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>Admin_Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="Admin_Login.css" />
+</head>
+
+<body>
+<div id="logo_div">
+<img id="image" src="Picsart_24-10-02_22-19-03-595.png" />
+<div id="logo_text">
+<span style="font-size:2.6vw;">ONGOLE</span>
+<p><span style="font-size:2.5vw; color:dodgerblue;">T</span>REASURE <span style="font-size:2vw;">S</span>AVINGS <span style="font-size:2vw; color:dodgerblue;">R</span>GUKT</p>
+</div>
+</div>
+
+<form name="admin_login" action="Registration_form.html">
+<fieldset id="admin_details">
+<legend>Admin_Login</legend>
+
+<table cellpadding="4vw" cellspacing="3vw">
+<tr>
+<td><label class="cat" for="admin_id"><b>User ID</b></label></td>
+<td><b class="cat">:</b><input type="text" id="admin_id" required /></td>
+</tr>
+<tr>
+<td><label class="cat" for="admin_pin"><b>Password</b></label></td>
+<td><b class="cat">:</b><input type="password" id="admin_pin" required /></td>
+</tr>
+</table>
+
+<input class="form_sub" type="submit" value="Login" onClick="credentialverfication"/>
+</fieldset>
+</form>
+
+</body>
+<script>function credentialverification()
+{var idexists=false;var pinexists=false;
+  while(true)
+  {if(document.admin_login.admin_id.value == "O201051")
+	 { idexists=true;
+	   	if(document.admin_login.admin_pin.value == "1051")
+	      {pinexists=true;
+	   	   document.admin_login.submit()
+	   	   }}}
+}</script>
+</html>

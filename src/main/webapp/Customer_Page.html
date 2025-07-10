@@ -1,0 +1,68 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>Customer_main_page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="Admin_page.css" />
+</head>
+
+<body>
+<iframe id="fr" name="my_data" src="tsr.html"></iframe>
+<div id="main">
+<table cellpadding="0" cellspacing="5">
+<tr>
+<th id="pro" colspan="2">Profile</th>
+</tr>
+
+<tr>
+<td class="rat">Acc. no</td>
+<td>:a_c_c_o_u_n_t</td>
+</tr>
+
+<tr>
+<td class="rat">Name</td>
+<td>:n_a_m_e</td>
+</tr>
+
+<tr>
+<td class="rat">Ph. no</td>
+<td>:ph_no</td>
+<tr>
+
+<tr>
+<td class="rat">Branch</td>
+<td>:Ongole</td>
+</tr>
+</table>
+
+<ul>
+<li><button id="but1" onclick="myfun1()">Check balance</button></li>
+<li><button id="but2" onclick="myfun2()">Transfer money</button></li>
+<li><button id="but3" onclick="myfun3()">Transaction history</button></li>
+<li><button id="but4" onclick="myfun4()">Change password</button></li>
+</ul>
+<a id="log_out" href="tsr.html">Log out</a>
+
+</div>
+<p></p>
+</body>
+
+<script>
+function myfun1()
+{
+	fr.src="Check_Balance.html";
+}
+function myfun2()
+{
+	fr.src="Transfer_Money.html";
+}
+function myfun3()
+{
+	fr.src="Customer_Login.html";
+}
+function myfun4()
+{
+	fr.src="Change_pass.html";
+}
+</script>
+</html>

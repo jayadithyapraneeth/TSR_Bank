@@ -1,0 +1,25 @@
+@charset "UTF-8";
+body{
+	background-color:white;
+}
+form{margin-top:2vw;}
+input{height:4.5vw;
+		width:20vw;
+		font-size:1.7vw;
+		border-radius:1.2vw;
+		text-indent:0.5vw;
+		border:2px solid gray;
+		margin-left:2vw;
+		}
+button{height:4vw;
+		width:9vw;
+		background-color:dodgerblue;
+		font-weight:bold;
+		font-size:1.7vw;
+		border:none;
+		border-radius:1vw;
+		color:white;
+		margin-left:1.7vw;
+		}
+button:hover{cursor:pointer;
+				filter:drop-shadow(0px 0px 2vw gold);}

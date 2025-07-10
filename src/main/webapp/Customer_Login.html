@@ -1,0 +1,39 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>Customer_Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="Login.css" />
+</head>
+
+<body>
+<div id="admin_log">
+<div id="logo_div">
+<img id="image" src="tsr_logo.jpg" />
+<div id="logo_text">
+<p style="font-size:1.5vw;">Ongole</p>
+<p><span style="font-size:2vw; color:dodgerblue;">T</span>REASURE <span style="font-size:2vw;">S</span>AVINGS <span style="font-size:2vw; color:dodgerblue;">R</span>GUKT</p>
+</div>
+</div>
+
+<form>
+<fieldset id="admin_details">
+<legend>Customer_Login</legend>
+
+<table cellpadding="4vw" cellspacing="3vw">
+<tr>
+<td><label class="cat" for="admin_id"><b>Acc. No</b></label></td>
+<td><b class="cat">:</b><input type="tel" pattern="[0-9]{16}" maxlength="16" id="admin_id" required /></td>
+</tr>
+<tr>
+<td><label class="cat" for="admin_pin"><b>Password</b></label></td>
+<td><b class="cat">:</b><input type="password" id="admin_pin" required /></td>
+</tr>
+</table>
+
+<input class="form_sub" type="submit" value="Login"/>
+</fieldset>
+</form>
+
+</body>
+</html>

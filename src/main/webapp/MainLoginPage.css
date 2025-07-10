@@ -1,0 +1,49 @@
+body{background-image:url('2wave-background-abstract-gradient-design_483537-3688.jpg');}
+.admin_but{height:3vw;
+			width:10vw;
+			font-size:1.5vw;
+			color:white;
+			background-color:dodgerblue;
+			border:none;
+			border-radius:1vw;
+			margin-top:2vw;
+			}
+.admin_but:hover{cursor:pointer;
+					filter:drop-shadow(5px 7px 3px gold);
+					}
+#admin_div{display:inline-block;
+			height:10vw;
+			border:2px solid gray;
+			border-radius:3vw;
+			padding:3vw 10vw 5vw 10vw;
+			float:right;
+			margin:8vw 5vw 0vw 0vw;
+			background-color:black;
+			}
+.reg_login_but{height:2vw;
+					width:10vw;
+					text-decoration:none;
+					border:none;
+					border-radius:0.5vw;
+					font-size:1.5vw;
+					background-color:lightgray;
+					color:black;
+					display:block;
+					}
+.reg_login_but:hover{filter:drop-shadow(3px 3px 3px gray);}
+#customer_opt{display:none;
+				margin-top:0.7vw;
+				position:absolute;
+				margin-left:5vw;
+				text-align:center;
+				}
+#customer_but{display:block;
+		position:relative;
+		}
+#image{height:7vw;
+		width:13vw;
+		float:left;
+		}
+#logo_div{padding-left:1vw;}
+#logo_text{padding-top:0.1vw;
+			color:white;}

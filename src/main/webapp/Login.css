@@ -1,0 +1,63 @@
+body{background-image:url('2wave-background-abstract-gradient-design_483537-3688.jpg')}
+form{float:right;
+		margin-right:4vw;
+		margin-top:4vw;
+		margin-right:30vw;
+		}
+#admin_details{
+				height:13vw;
+				width:30vw;
+				padding:5vw;
+				border:2px solid gray;
+				border-radius:2vw;
+				text-align:center;
+				background-color:black;;
+				color:white;
+}
+.admin_login{height:3vw;
+			width:10vw;
+			font-size:1.5vw;
+			color:white;
+			background-color:dodgerblue;
+			border:none;
+			border-radius:1vw;
+			margin-top:2vw;
+			}
+input{height:2.5vw;
+		width:20vw;
+		font-size:1.5vw;
+		border-radius:1.75vw;
+		text-indent:1vw;
+		border:2px solid lightgray;
+}
+.cat{font-size:1.5vw;
+		color:white;
+		font-family:Roboto;}
+.form_sub{height:2.5vw;
+			width:10vw;
+			font-size:1.4vw;
+			border:none;
+			background-color:dodgerblue;
+			color:white;
+			margin-top:2.7vw;
+			text-indent:0;
+			}
+.form_sub:hover{cursor:pointer;
+					height:2.6vw;
+					width:12vw;
+					font-size:1.7vw;
+					}
+legend{font-family:Roboto;
+		font-size:2.2vw;
+		text-align:left;
+		}
+#main{height:35vw;
+		width:50vw;
+		}
+#image{height:7vw;
+		width:13vw;
+		float:left;
+		}
+#logo_div{padding-left:1vw;}
+#logo_text{padding-top:0.1vw;
+color:white;}

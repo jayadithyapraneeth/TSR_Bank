@@ -1,0 +1,67 @@
+body{background-image:url('IMG_20241002_211611.jpg');
+		}
+input,select{height:2vw;
+		width:17vw;
+		font-size:1vw;
+		border-radius:1.75vw;
+		text-indent:1vw;
+		border:2px solid lightgray;
+	}
+
+#male,#female,#rns{height:1.5vw;
+		width:3vw;
+		font-size:0.7vw;
+		border-radius:1.75vw;
+		text-indent:0vw;
+		border:2px solid lightgray;
+		}
+.cat{font-size:1.3vw;
+		font-family:Roboto;
+		color:white;
+		}
+b{color:red;
+	font-size:1vw;
+	}
+#new_cust_details{height:40.8vw;
+					width:43vw;
+					padding:5vw;
+					padding-top:0vw;
+					border:2px solid gray;
+					border-radius:2vw;
+					text-align:center;
+					background-color:black;
+					color:white;
+				
+					margin-right:10vw;
+				}
+legend{font-family:Roboto;
+		font-size:2.2vw;
+		text-align:left;
+		}
+#form_sub{height:2.5vw;
+			width:10vw;
+			font-size:1.4vw;
+			border:none;
+			background-color:dodgerblue;
+			color:white;
+			margin-top:0.9vw;
+			text-indent:0;
+			text-align:center;
+			}
+#form_sub:hover{cursor:pointer;
+					height:2.7vw;
+					width:11vw;
+					font-size:1.55vw;
+					filter:drop-shadow(0vw 0vw 1.5vw gold);
+					}
+#image{height:7vw;
+		width:13vw;
+		float:left;
+		}
+#logo_div{padding-left:1vw;
+			height:7vw;
+			width:35vw;
+			float:left;
+			}
+#logo_text{padding-top:0.1vw;
+			color:white;}

@@ -1,0 +1,68 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>Admin_main_page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="Admin_page.css" />
+</head>
+
+<body>
+<iframe id="fr" name="my_data" src="tsr.html"></iframe>
+<div id="main">
+<table cellpadding="0" cellspacing="5">
+<tr>
+<th id="pro" colspan="2">Profile</th>
+</tr>
+
+<tr>
+<td class="rat">User ID</td>
+<td>:u_s_e_r i_d</td>
+</tr>
+
+<tr>
+<td class="rat">Name</td>
+<td>:n_a_m_e</td>
+</tr>
+
+<tr>
+<td class="rat">Ph. no</td>
+<td>:ph_no</td>
+<tr>
+
+<tr>
+<td class="rat">Branch</td>
+<td>:Ongole</td>
+</tr>
+</table>
+
+<ul>
+<li><button id="but1" onclick="myfun1()">New Applications</button></li>
+<li><button id="but2" onclick="myfun2()">Customers</button></li>
+<li><button id="but3" onclick="myfun3()">Transaction history</button></li>
+<li><button id="but4" onclick="myfun4()">Change password</button></li>
+</ul>
+<a id="log_out" href="tsr.html">Log out</a>
+
+</div>
+<p></p>
+</body>
+
+<script>
+function myfun1()
+{
+	fr.src="tsr.html";
+}
+function myfun2()
+{
+	fr.src="search_customer.html";
+}
+function myfun3()
+{
+	fr.src="Customer_Login.html";
+}
+function myfun4()
+{
+	fr.src="change_pass.html";
+}
+</script>
+</html>

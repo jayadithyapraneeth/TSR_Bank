@@ -1,0 +1,36 @@
+body{background-image:url('black-desktop-background-xzo9qn4bhizzspjv.jpg');}
+#image{height:7vw;
+		width:13vw;
+		float:left;
+		}
+#logo_div{padding-left:1vw;}
+#logo_text{padding-top:0.1vw;
+			color:white;
+			}
+#ok{height:2.5vw;
+			width:10vw;
+			font-size:1.4vw;
+			border:none;
+			background-color:dodgerblue;
+			color:white;
+			margin-top:0.5vw;
+			text-indent:0;
+			text-align:center;
+			font-size:1.5vw;
+			border-radius:1.75vw;
+			}
+#ok:hover{cursor:pointer;
+				height:2.7vw;
+				width:11vw;
+				font-size:1.7vw;
+				filter:drop-shadow(0vw 0vw 1.5vw gold);
+				}
+#tq_pop{height:20vw;
+		width:35vw;
+		border:2px solid gray;
+		border-radius:2.5vw;
+		text-align:center;
+		margin:5vw 0vw 0vw 30vw;
+		}
+#tq_text{font-size:2vw;
+			color:white;}

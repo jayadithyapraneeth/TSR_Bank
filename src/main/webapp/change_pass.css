@@ -1,0 +1,51 @@
+body{background-image:url('2wave-background-abstract-gradient-design_483537-3688.jpg');}
+form{float:right;
+		margin:5vw 25vw 0vw 0vw;
+		}
+#image{height:7vw;
+		width:13vw;
+		float:left;
+		}
+#logo_div{padding-left:1vw;}
+#logo_text{padding-top:0.1vw;
+			color:white;
+			}
+table{color:white;}
+#field{height:20vw;
+			width:37vw;
+			padding:2vw 7vw 3vw 5vw;
+			border:2px solid gray;
+			border-radius:2vw;
+			text-align:center;
+			background-color:black;
+			color:white;
+			}
+.cat{font-weight:bold;
+		font-size:1.67vw;
+		font-family:Roboto;
+		}
+input{height:2.8vw;
+		width:17vw;
+		font-size:1.5vw;
+		border-radius:1.75vw;
+		text-indent:1vw;
+		border:2px solid lightgray;
+		font-weight:bold;
+		}
+#form_sub{height:2.5vw;
+			width:10vw;
+			font-size:1.4vw;
+			border:none;
+			background-color:dodgerblue;
+			color:white;
+			margin-top:1.5vw;
+			text-indent:0;
+			text-align:center;
+			letter-spacing:0.1vw;
+			}
+#form_sub:hover{cursor:pointer;
+					height:2.7vw;
+					width:11vw;
+					font-size:1.55vw;
+					filter:drop-shadow(0vw 0vw 1.5vw gold);
+					}
