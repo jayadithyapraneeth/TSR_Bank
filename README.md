@@ -86,7 +86,8 @@ Built to simulate real-world banking operations.
 
 ----
 
-graph TD
+graphical control flow :
+
 A[Customer Registration Form] --> B[Admin Dashboard]
 B -->|Approve| C[Customer Account Activated]
 B -->|Reject| D[Application Denied]
