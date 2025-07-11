@@ -103,10 +103,12 @@ F --> G[Admin Reviews Requests]
 
 
 // Developed by JAYADITHYA PRANEETH
+
 // TSRBank — Educational Banking simulation Project
 
 This is a personal, educational simulation created solely by JAYADITHYA for demonstration and concept validation only.
 
 //This project is strictly private and not intended for public reuse
+
 //Any modification, or use of any part of this project is explicitly prohibited without the author’s written consent.
 
