@@ -89,11 +89,18 @@ Built to simulate real-world banking operations.
 graphical control flow :
 
 A[Customer Registration Form] --> B[Admin Dashboard]
+
 B -->|Approve| C[Customer Account Activated]
+
 B -->|Reject| D[Application Denied]
+
 C --> E[Customer Login (Change Password)]
+
 E --> F[Dashboard: Transactions, Loans, Insurance]
+
 F --> G[Admin Reviews Requests]
+
+
 
 // Developed by JAYADITHYA PRANEETH
 // TSRBank — Educational Banking simulation Project
