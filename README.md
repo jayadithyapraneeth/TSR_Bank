@@ -102,11 +102,11 @@ F --> G[Admin Reviews Requests]
 
 
 
-// Developed by JAYADITHYA PRANEETH
+// Developed by JAYADITHYA PRANEETH, MAYIF,& NIKHIL
 
 // TSRBank — Educational Banking simulation Project
 
-This is a personal, educational simulation created solely by MACHAVARAPU JAYADITHYA PRANEETH for demonstration and concept validation only.
+This is a personal, educational simulation created by the team MACHAVARAPU JAYADITHYA PRANEETH, SHAIK MAYIF, & KANDLAGUNTA NIKHIL for demonstration and concept validation only.
 
 //This project is strictly private and not intended for public reuse
 
