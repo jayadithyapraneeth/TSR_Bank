@@ -1,116 +1,399 @@
-# TSRBank 🏦  
-A Java Servlet-Based Dynamic Banking Web Application
+# TSRBank — Java Servlet-Based Banking Simulation
 
-## 📌 Project Overview
-**TSRBank** is a full-featured, banking web application developed with Java Servlets and integrated with MySQL database via JDBC, offering secure online banking capabilities. It supports detailed customer registration, role-based functionalities for employees (admins), and features for loan and insurance management—all backed by a MySQL database and deployed on Apache Tomcat 11 server.
-Built to simulate real-world banking operations.
+TSRBank is an academic banking simulation web application built using **HTML, CSS, Java Servlets, JDBC, and MySQL**. It simulates essential banking workflows through separate customer and administrator interfaces, including customer onboarding, account operations, transaction management, and loan and insurance application workflows.
 
-## 🧰 Technology Stack
+The application was developed as a three-member academic team project.
 
-| Layer        | Technologies Used                                                                 |
-|--------------|-----------------------------------------------------------------------------------|
-| Backend      | Java Servlets (`Java EE perspective`)  -- Dynamic Backend logic                   |
-| Frontend     | HTML, CSS, JavaScript (`PrintWriter.println()` for dynamic rendering)             |
-| Database     | MySQL (with `mysql-connector-j-9.3.0.jar`)                                        |
-| JDBC         | Connection bridge between Servlets and database                                   |
-| Server       | Apache Tomcat 11.0.4 (with `servlet-api.jar`)   --Local servlet deployment        |
-| Runtime      | JDK 21  --compiles and runs the project--                                         |
-| IDE          | Eclipse/IntelliJ (configured for dynamic web application deployment)              |
-| Data Transfer| Session Variables (preferred over cookies for enhanced security)                  |
-
-> ⚙️ Make sure the jar files required are added to the classpath and deployment assembly(`mysql-connector-j-9.3.0.jar` and `servlet-api.jar`).
-
-
-## 🔐 User Roles & Access
-
-### 🧑‍💼 Customers
-- **Detailed Registration Form** : A comprehensive applicatio form collecting all required details for account creation.
-- **Approval Flow** : Admins verify and approve registrations
-- **Login Credentials** :
-  - Account No + Default Password will be sent through email
-  - Default Password must be changed in the first login session only 
-- **First Login:** Account No + default password (sent via email).
-- **Mandatory Password Change** during first login.
-- **Secure Banking/Dashboard Features:**
-  - Transfer money
-  - Deposit/withdraw money (ATM/physical bank only)
-  - Balance inquiry (secured by password)
-  - Transaction history (with search feature; filter coming soon)
-- **Loan Applications:** Personal, Mortgage, Student, Automobile.
-- **Insurance Requests:** Life, Home, Vehicle.
-- **View Profile Page:** Displays name, phone, email, branch, and account number.
-
-### 🧑‍💻 Admins (Bank Employees)
- **Role-specific login with admin ID and password.
-- View and process customer applications (approve/reject).
-- Assist in transactions for physically challenged or illiterate customers.
-- Approve loans and insurance requests after background checks.
-- Search across customer profiles and transaction history.
-
->Future Feature 📤 Admin email notifications are being added for automated, timely communication.
+> **Project type:** Academic team project  
+> **Application:** Server-rendered Java web application  
+> **Deployment:** Local Apache Tomcat server
 
 ---
 
-🎯 Design Intent
-- Empathetic Accessibility: Admins can transact on behalf of customers who need assistance
-- Approval-Based Privileges: Major actions require admin review
-- Session Management: Secure data transitions via session variables
-- Email Communication: Required for registration and notifications
-- SMS Integration: Feasibility is limited due to API cost, technical complexity, and mentorship availability
-- Role-Specific Login Pages:
-- Customers and Admins are having dedicated login portals ensuring clear UI and security for each role
+## 1. Project Overview
 
-----
+TSRBank simulates the interaction between customers and bank employees through two role-specific interfaces.
 
-🛠️ Local Setup Instructions
-🧰 Prerequisites
-- Java IDE (Eclipse, IntelliJ) with Java EE Perspective
+The application follows an approval-based customer onboarding process. A prospective customer submits a registration application, which an administrator can review and accept or reject. Approved customers can then access their banking dashboard and use the available account services.
+
+The project brings together several foundational backend development concepts:
+
+- Java Servlet-based request handling.
+- JDBC-based relational database interaction.
+- Session-based user and workflow state management.
+- Prepared statements for parameterised SQL queries.
+- Customer and administrator role-specific workflows.
+- Transaction recording and account-balance updates.
+- Form-based application submission.
+
+The application is intended for academic demonstration and learning. It is not a production banking system.
+
+## 2. Core Features
+
+### 2.1 Customer Onboarding
+
+- Customer registration through a detailed application form.
+- Temporary storage of submitted customer details before approval.
+- Administrator review of pending applications.
+- Application acceptance or rejection.
+- Account creation and customer credential generation following approval.
+- First-login password-change workflow.
+
+### 2.2 Customer Banking Dashboard
+
+After authentication, customers can access a dashboard containing their account information and available banking operations.
+
+| Feature | Description |
+|---|---|
+| Account profile | View basic customer and account information. |
+| Balance inquiry | Check the current account balance after credential verification. |
+| Money transfer | Transfer funds to another registered account. |
+| Transaction history | View recorded account transactions. |
+| Password change | Access the customer password-change workflow. |
+| Loan applications | Access the available loan application categories. |
+| Insurance applications | Access the available insurance application categories. |
+
+### 2.3 Fund Transfers
+
+The money-transfer workflow includes:
+
+1. Entering the recipient's account number and transfer amount.
+2. Verifying the sender's credentials.
+3. Checking whether the recipient account exists.
+4. Checking the sender's available balance.
+5. Updating the sender's and recipient's account balances.
+6. Recording the transfer in the transaction history.
+
+The implementation uses JDBC statements to interact with the customer and transaction-history tables.
+
+### 2.4 Deposits and Withdrawals
+
+The application includes deposit and withdrawal workflows for customer and administrator operations.
+
+- Deposits increase the selected account balance.
+- Withdrawals check the available balance before deducting the requested amount.
+- Successful operations are recorded in the transaction history.
+- Credential verification is performed before processing the operation.
+
+### 2.5 Loan Applications
+
+Customers can access different loan-related application workflows, including:
+
+- Personal loans
+- Mortgage loans
+- Student loans
+- Automobile loans
+
+The repository also contains a fixed-deposit application workflow.
+
+### 2.6 Insurance Applications
+
+The application provides separate forms and workflows for:
+
+- Life insurance
+- Home insurance
+- Vehicle insurance
+
+These forms collect the information relevant to the selected application category.
+
+### 2.7 Administrator Dashboard
+
+The administrator interface provides access to bank-management operations, including:
+
+- Reviewing and processing new customer applications.
+- Viewing existing customer information.
+- Initiating transfers on behalf of customers.
+- Performing deposit and withdrawal operations.
+- Viewing transaction history.
+- Changing administrator credentials.
+
+The application also includes administrator-assisted transaction workflows for customers who may need help accessing banking operations independently.
+
+---
+
+## 3. Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Backend | Java, Jakarta Servlets |
+| Database connectivity | JDBC |
+| Database | MySQL |
+| Frontend | HTML, CSS, JavaScript |
+| Dynamic page rendering | Java `PrintWriter` |
+| Application server | Apache Tomcat 11.0.4 |
+| Java runtime | JDK 21 |
+| JDBC driver | MySQL Connector/J 9.3.0 |
+| Development environment | Eclipse / IntelliJ IDEA |
+
+The backend handles HTTP requests through servlet endpoints, performs database operations using JDBC, and maintains application state through HTTP sessions.
+
+Several pages are dynamically generated by the servlets using `PrintWriter`, while the web application also contains separate HTML, CSS, and JavaScript resources.
+
+---
+
+## 4. Application Architecture
+
+TSRBank follows a servlet-centric architecture in which individual servlets handle specific application workflows.
+
+```text
+                         Client Browser
+                               |
+                               |
+                     HTTP Requests / Responses
+                               |
+                               v
+                    Apache Tomcat 11.0.4
+                               |
+                               v
+                       Java Servlets
+                               |
+              +----------------+----------------+
+              |                |                |
+              v                v                v
+        Authentication     Banking          Application
+        and Sessions       Operations       Workflows
+              |                |                |
+              |                |                |
+              +----------------+----------------+
+                               |
+                               v
+                              JDBC
+                               |
+                               v
+                         MySQL Database
+```
+
+### Main application responsibilities
+
+| Component | Responsibility |
+|---|---|
+| Authentication servlets | Handle customer and administrator login and credential verification. |
+| Registration servlets | Collect and process new customer applications. |
+| Approval servlets | Process pending customer applications. |
+| Banking servlets | Handle balance inquiry, transfers, deposits, and withdrawals. |
+| Transaction-history servlets | Retrieve and display recorded transactions. |
+| Loan application servlets | Handle the different loan application forms and submissions. |
+| Insurance application servlets | Handle insurance application workflows. |
+| Dashboard servlets | Generate role-specific dashboard pages and navigation. |
+
+The application uses HTTP sessions to retain information such as the logged-in account, user category, and current workflow state across requests.
+
+---
+
+## 5. Database
+
+The project uses **MySQL** as its relational database.
+
+The database schema is included in:
+
+`docs/tsrbank1.sql`
+
+The schema contains tables supporting the application's major functional areas, including:
+
+- Customer details and login credentials.
+- Temporary customer registration details.
+- Administrator details and login credentials.
+- Transaction history.
+- Personal, mortgage, student, and automobile loan applications.
+- Fixed-deposit applications.
+- Life, home, and vehicle insurance information.
+
+The database stores account information, customer records, application details, and transaction records used by the servlet workflows.
+
+**Important:** The committed SQL dump must be sanitised before public use. Do not import or redistribute its existing personal records or credentials. Use a clean schema-only copy with synthetic demonstration data.
+
+---
+
+## 6. Repository Structure
+
+```text
+TSR_Bank/
+│
+├── docs/
+│   ├── Screenshots/
+│   │   ├── Customer login & operations/
+│   │   ├── admin operations/
+│   │   └── new account/
+│   │
+│   └── tsrbank1.sql
+│
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/
+│       │       └── servlet/
+│       │           └── bank/
+│       │               ├── CustomerRegisterServlet.java
+│       │               ├── CustomerLoginServlet.java
+│       │               ├── CustomerHomeServlet.java
+│       │               ├── AdminLoginServlet.java
+│       │               ├── AdminHomeServlet.java
+│       │               ├── TransferMoneyServlet.java
+│       │               ├── CheckBalanceServlet.java
+│       │               ├── DepositAndWithdrawServlet.java
+│       │               ├── ApplicationApprovalServlet.java
+│       │               ├── LoanApplicationSubmissionServlet.java
+│       │               └── ...
+│       │
+│       └── webapp/
+│           ├── WEB-INF/
+│           │   └── web.xml
+│           ├── HTML resources
+│           ├── CSS stylesheets
+│           ├── JavaScript files
+│           └── image assets
+│
+└── README.md
+```
+
+The structure above highlights the principal application directories and representative servlet classes. The repository contains additional servlet classes for individual banking and application workflows.
+
+---
+
+## 7. Local Setup and Execution
+
+### Prerequisites
+
+Install the following software:
+
 - JDK 21
+- MySQL Server 8.0 or later
 - Apache Tomcat 11.0.4
-- MySQL Server
-**Required JAR files:
-  - mysql-connector-j-9.3.0.jar
-  - servlet-api.jar
+- Eclipse IDE with Enterprise Java / Web Development support, or a compatible Java IDE
+- MySQL Connector/J 9.3.0
 
-----
+### Step 1 — Clone the repository
 
-⚙️ Configuration Steps
-1. Install MySQL & Create Database Schema
- - Tables for customers, admins, transactions, loans, and insurance
- - Configure credentials in dbconfig.properties
-2 Add JARs to Project
- - Place the required JARs in classpath and deployment assembly
-3. Run on Apache Tomcat
- - Deploy project to Tomcat 11.0.4
- - Access via http://localhost:8080/TSRBank
+```bash
+git clone https://github.com/jayadithyapraneeth/TSR_Bank.git
+```
 
-----
+Open the cloned project in your Java IDE.
 
-graphical control flow :
+### Step 2 — Configure the MySQL database
 
-A[Customer Registration Form] --> B[Admin Dashboard]
+1. Start the MySQL server.
+2. Create a database named `tsrbank`.
+3. Import a sanitised, schema-only version of the SQL file after removing the committed sample records.
+4. Ensure that the database tables required by the application are available.
 
-B -->|Approve| C[Customer Account Activated]
+The original SQL dump is located at:
 
-B -->|Reject| D[Application Denied]
+```text
+docs/tsrbank1.sql
+```
 
-C --> E[Customer Login (Change Password)]
+### Step 3 — Configure database connectivity
 
-E --> F[Dashboard: Transactions, Loans, Insurance]
+The current servlet implementation contains database connection details directly in the Java source.
 
-F --> G[Admin Reviews Requests]
+Before running the application, replace these with your own local database configuration. Do not commit database usernames, passwords, or other secrets to the repository.
 
+### Step 4 — Add the required libraries
 
+Make the following JAR files available to the web application:
 
-// Developed by JAYADITHYA PRANEETH, MAYIF,& NIKHIL
+- `mysql-connector-j-9.3.0.jar`
+- The Servlet API provided by the configured Tomcat 11 installation.
 
-// TSRBank — Educational Banking simulation Project
+Avoid packaging a separate Servlet API implementation into the application when it is already supplied by the server.
 
-This is a personal, educational simulation created by the team MACHAVARAPU JAYADITHYA PRANEETH, SHAIK MAYIF, & KANDLAGUNTA NIKHIL for demonstration and concept validation only.
+### Step 5 — Configure Apache Tomcat
 
-//This project is strictly private and not intended for public reuse
+1. Configure Apache Tomcat 11.0.4 in your IDE.
+2. Add the project as a web application to the server.
+3. Verify the project deployment and library configuration.
+4. Start the Tomcat server.
 
-//This project is publicly visible only for showcasing the author's skills.
+### Step 6 — Open the application
 
-//Any modification, or use of any part of this project is explicitly prohibited without the author’s written consent.
+Once deployed, access:
 
+```text
+http://localhost:8080/TSRBank
+```
+
+The application is configured to use `mainloginpage` as its welcome resource through `web.xml`.
+
+---
+
+## 8. Screenshots
+
+The repository includes screenshots organised into three functional groups.
+
+### Customer Login and Banking Operations
+
+Screenshots covering customer login and account-related workflows.
+
+### Administrator Operations
+
+Screenshots covering administrator dashboard operations and customer management.
+
+### New Account Registration
+
+Screenshots illustrating the customer registration and onboarding workflow.
+
+Browse the [`docs/Screenshots`](docs/Screenshots/) directory to view the available application captures.
+
+---
+
+## 9. Learning Outcomes
+
+Developing TSRBank provided practical experience with:
+
+- Building server-side web applications using Java Servlets.
+- Handling HTTP GET and POST requests.
+- Connecting Java applications to MySQL using JDBC.
+- Executing parameterised SQL queries using `PreparedStatement`.
+- Managing user sessions across multiple servlet requests.
+- Implementing role-specific customer and administrator workflows.
+- Designing relational tables for banking operations.
+- Processing account transfers and maintaining transaction records.
+- Building form-driven workflows for loan and insurance applications.
+- Deploying Java web applications on Apache Tomcat.
+
+The project also provided practical exposure to the challenges of coordinating multiple application workflows around shared customer and account data.
+
+---
+
+## 10. Project Scope and Limitations
+
+TSRBank is an educational banking simulation intended to demonstrate Java web development and database-driven application workflows.
+
+It should not be treated as a production-ready financial application.
+
+The current implementation has limitations that would need to be addressed before any real-world deployment, including:
+
+- Database credentials are currently embedded in servlet source code.
+- Passwords are not protected using a production-grade password-hashing implementation.
+- Banking operations need stronger transaction-boundary handling and rollback guarantees.
+- Authentication, session management, and authorisation require additional security hardening.
+- Input validation and output encoding need further improvement.
+- Sensitive customer information must be protected through appropriate data-handling practices.
+- Production deployment would require HTTPS, secure configuration management, auditing, and additional testing.
+
+These limitations are important considerations when interpreting the project: its purpose is to demonstrate foundational application development, not to provide real banking services.
+
+---
+
+## 11. Team and Contributions
+
+**TSRBank was developed as a three-member academic team project.**
+
+### Team Members
+
+1. **Machavarapu Jayadithya Praneeth** - Backend
+2. **Shaik Mayif** - Backend
+3. **Kandlagunta Nikhil** - Frontend
+
+The project was developed collaboratively as an academic team effort, bringing together the application concept, user-facing workflows, and implementation of the banking simulation.
+
+---
+
+## 12. Project Disclaimer
+
+TSRBank is an educational banking simulation developed for academic demonstration and concept validation.
+
+It is not affiliated with or operated by a real financial institution. It must not be used to process actual financial transactions or store real customer banking information.
+
+The repository is publicly available for showcasing the project's development work. All rights to the project remain with its author and contributors. Reuse, modification, or redistribution of the project requires prior written permission.
